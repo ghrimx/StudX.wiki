@@ -1,9 +1,9 @@
 # Purpose
-The aim of this document is to gather and analyze and give an in-depth insight of the complete _StudX_ system by defining the problem statement in detail. Nevertheless, it also concentrates on the capabilities required by "fictive" stakeholders and their needs while defining high-level product features. The detailed requirements of _StudX_ system are provided in this document.
+The purpose of this SRS document is to provide a detailed overview of our software product _StudX_, its features,  capabilities and goals. This document describes the project's target audience and its user interface, hardware and software requirements. It defines how our stakeholders (client, team and audience,...) see the product and its functionality. I, the author, hope the documents provided and the overall project help any designer and developer to assist in software delivery lifecycle (SDLC) processes.
 
-_**Disclaimer:**_ This document and the overall project is the fruit of the sole desire of the author to illustrate and reflect on the process of Software development and is in no circumstances intended to be for commercial use. 
+_**Disclaimer: This document and the overall project is the fruit of the sole desire of the author to illustrate and to reflect on the process of Software development and is in no circumstances intended for commercial use. References to stakeholders, clients, team or audience and their needs is purely fictive**_ 
 
-Definitions
+## Scope
 Background
 System overview
 References

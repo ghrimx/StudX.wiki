@@ -1,0 +1,1 @@
+[Software requirements specification](https://github.com/ghrimx/StudX/wiki/Software-requirements-specification)

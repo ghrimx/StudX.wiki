@@ -1,5 +1,7 @@
-## Index
-[Overall description](https://github.com/ghrimx/StudX/wiki/Software-requirements-specification#overall-description)
+Index:
+* [Overall description](https://github.com/ghrimx/StudX/wiki/Software-requirements-specification#overall-description)
+
+***
 
 # Introduction
 

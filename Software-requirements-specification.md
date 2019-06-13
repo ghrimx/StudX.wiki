@@ -24,18 +24,18 @@ The detailed design and product functions of _StudX_ with user characteristics p
 _StudX_ should support four types of interfaces namely user, hardware, software and communication. A brief description of each is provided in the following sections.
 
 ## User interfaces
-The user interface should be compatible to any browser such
+The user interface is a web page that allows the user to interact with the database. The web pages are rendered in a web browser and this one should be compatible to any browser such Internet Explorer, Mozilla Firefox, Chrome, Safari,...
 
-Hardware interfaces
-Software interfaces
-Communication Interfaces
-Memory Constraints
-Design constraints
-Operations
-Site Adaptation Requirements
-Product functions
-User characteristics
-Constraints, assumptions and dependencies
+## Hardware interfaces
+## Software interfaces
+## Communication Interfaces
+## Memory Constraints
+## Design constraints
+## Operations
+## Site Adaptation Requirements
+## Product functions
+## User characteristics
+##  Constraints, assumptions and dependencies
 
 # Specific requirements
 External interface requirements

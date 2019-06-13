@@ -1,4 +1,8 @@
+## Index
+[Overall description](https://github.com/ghrimx/StudX/wiki/Software-requirements-specification#overall-description)
+
 # Introduction
+
 ## Purpose
 The purpose of this SRS document is to provide a detailed overview of our software product _StudX_, its features,  capabilities and goals. This document describes the project's target audience and its user interface, hardware and software requirements. It defines the expectations of our stakeholders (client, team and audience,...) and how they see the product and its functionality. I, the author, hope the documents provided and the overall project help any designer and developer to assist in software delivery lifecycle (SDLC) processes.
 

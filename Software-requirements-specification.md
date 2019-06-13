@@ -1,6 +1,6 @@
 Index:
 * [Overall description](https://github.com/ghrimx/StudX/wiki/Software-requirements-specification#overall-description)
-[Product perspective](https://github.com/ghrimx/StudX/wiki/Software-requirements-specification#product-perspective)
+* [Product perspective](https://github.com/ghrimx/StudX/wiki/Software-requirements-specification#product-perspective)
 ***
 
 # Introduction

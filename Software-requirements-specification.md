@@ -5,19 +5,27 @@ The purpose of this SRS document is to provide a detailed overview of our softwa
 _**Disclaimer: This document and the overall project is the fruit of the sole desire of the author to illustrate and to reflect on the process of Software development and is in no circumstances intended for commercial use. References to stakeholders, clients, team or audience and their needs is purely fictive**_ 
 
 ## Scope
-The purpose of the online school management system (_StudX_) is to ease management and to create a convenient and easy-to-use application for staff and non-staff people. Above all, we hope to provide a comfortable user experience along with the necessary features to manage a school on a daily basis.
+The purpose of the online school management system (_StudX_) is to ease management and to create a convenient and easy-to-use application for staff and non-staff people. Above all, we hope to provide a comfortable user experience along with the necessary features to manage a school on a daily basis. Finally, we make the wish to improve in general the educational system to make _School_ a better place to be!  
 
 ## Definition, Acronyms, and Abbreviations
 
 ## System overview
-The system is based on a relational database with its records management and operation functions. The relational database has been design to be as much flexible and scalable as possible. While every school has its own needs and requirements on the type of data to store and on how the end-user can access it, we hope that the DB design and the functions used to retrieve these data cover the most common scenario.
+The system is based on a relational database with its records management and operation functions. The relational database has been design to be as flexible and scalable as possible. While every school has its own needs and requirements on the type of data to record, on the management of data and on how the end-user can access it, we hope the DB design and the functions used to retrieve these data cover the most common scenario.
  
 ## References
 
 # Overall description
-Product perspective
-System Interfaces
-User interfaces
+This document contains the solution proposed to School manager to favor collaboration among staff and external people as well as to improve work efficiency and data integrity. It contains a list of stakeholders and users of the proposed solution. It also gathers the needs and wants of the stakeholders that were identified by _"self reflection"_. It further lists and briefly describes the major features and the overall architecture of the proposed system. 
+
+The detailed design and product functions of _StudX_ with user characteristics permitted constraints, assumptions, dependencies and requirements subsets will be detailed in a separate document. 
+
+# Product perspective
+## System Interfaces
+_StudX_ should support four types of interfaces namely user, hardware, software and communication. A brief description of each is provided in the following sections.
+
+## User interfaces
+The user interface should be compatible to any browser such
+
 Hardware interfaces
 Software interfaces
 Communication Interfaces

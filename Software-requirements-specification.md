@@ -34,7 +34,11 @@ The user interface is a web page that allows the user to interact with the datab
 The user interface should also be responsive to adapt various screen size.
 
 ## Hardware interfaces
+As the application will run over the internet, the hardware interface has to satisfy all the requirements to connect to the web and to distribute web pages. Some examples are modem, server, wan-lan, wifi, ethernet cable,...
+
 ## Software interfaces
+
+
 ## Communication Interfaces
 ## Memory Constraints
 ## Design constraints

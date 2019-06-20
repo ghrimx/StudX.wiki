@@ -57,7 +57,14 @@ _StudX_ system should be GDPR compliant.
 The following features are required:
 * user data privacy
 * student data privacy
-* clear authentication and auth 
+* authentication and role activated functionality
+* role base data authorization restriction 
+* discipline management
+* student attendance management (arrival, departure, absences)
+* student and teacher schedule integration (a full feature planning system is out of scope)
+* internal/external communication 
+* basic accountability system (fee issue/tracking)
+
 
 ## Operations
 ## Site Adaptation Requirements

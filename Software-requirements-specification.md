@@ -38,6 +38,11 @@ As the application will run over the internet, the hardware interface has to sat
 
 ## Software interfaces
 The software global interface will be organised in multiple modules, namely python apps*. Each module will be in charge of its own business logic (e.g. student related data management, user management, communication, finance, schedule,...)
+* The user interface content depends on the user's role and its permissions. To allow flexibility, the default authentication system will be abstracted. The default authentication system will therefore communicate with the user custom module
+* The student module shall communicate with the user module to get data permissions
+* The student module shall communicate with the communication module to report "events"
+* The student module shall communicate with the schedule module to manage attendance
+* The finance module shall communicate with the student module to get student information
 
 *Python apps are used in this project to organize and segregate the code rather to make reusable standalone apps
 

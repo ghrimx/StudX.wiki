@@ -37,6 +37,9 @@ The user interface should also be responsive to adapt various screen size.
 As the application will run over the internet, the hardware interface has to satisfy all the requirements to connect to the web and to distribute web pages. Some examples are modem, server, wan-lan, wifi, ethernet cable,...
 
 ## Software interfaces
+The software global interface will be organised in multiple modules, namely python apps*. Each module will be in charge of its own business logic (e.g. student related data management, user management, communication, finance, schedule,...)
+
+*Python apps are used in this project to organize and segregate the code rather to make reusable standalone apps
 
 
 ## Communication Interfaces

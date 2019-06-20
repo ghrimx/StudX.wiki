@@ -46,10 +46,19 @@ The software global interface will be organised in multiple modules, namely pyth
 
 *Python apps are used in this project to organize and segregate the code rather to make reusable standalone apps
 
-
 ## Communication Interfaces
+_StudX_ system should use HTTP protocol to communicate over the internet. No intranet will be put in place. Internal communication will have to transit through the database.
+
 ## Memory Constraints
+The system and its database should have access to at least 2 To of physical memory. This size memory foreseen further growth of the database.
+
 ## Design constraints
+_StudX_ system should be GDPR compliant.
+The following features are required:
+* user data privacy
+* student data privacy
+* clear authentication and auth 
+
 ## Operations
 ## Site Adaptation Requirements
 ## Product functions

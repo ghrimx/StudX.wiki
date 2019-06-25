@@ -5,8 +5,7 @@ Index:
 
 # Introduction
 
-Product requirements (PRD) and the technical requirements (TRD) are combined in this "software requirements specification" document. The "technical design" will be covered in a distinct document (Technical design document 
-- TDD). 
+Product requirements (PRD) and the technical requirements (TRD) are combined in this "software requirements specification" document. The "technical design" will be covered in a distinct document (Technical design document - TDD). 
 
 ## Purpose
 The purpose of this SRS document is to provide a detailed overview of our software product _StudX_, its features,  capabilities and goals. This document describes the project's target audience and its user interface, hardware and software requirements. It defines the expectations of our stakeholders (client, team and audience,...) and how they see the product and its functionality. I, the author, hope the documents provided and the overall project help any designer and developer to assist in software delivery lifecycle (SDLC) processes.

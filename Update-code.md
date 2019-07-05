@@ -1,4 +1,4 @@
-`# /StudX_dir/StudX/schedule/views.py
+```# /StudX_dir/StudX/schedule/views.py
 
 from django.shortcuts import render, get_object_or_404, redirect
 from django.http import HttpResponse, HttpResponseRedirect, Http404
@@ -109,4 +109,4 @@ def create_edit_slot(request, id=None):
 		
 
 
-`
+```

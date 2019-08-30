@@ -13,4 +13,4 @@
 # User module
 ![User_module](https://user-images.githubusercontent.com/6607633/64019771-549db080-cb30-11e9-801e-d43bd5c59c03.png)
 
-Full model document: [StudX_DB_model](docs/StudX_DB_model.mwb)
+Full model document: [StudX_DB_model](https://github.com/ghrimx/StudX/blob/master/docs/StudX_DB_model.mwb)
